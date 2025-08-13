@@ -1,0 +1,230 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Archivo;
+  overflow-x: hidden;
+}
+
+:root {
+  --black: #442849;
+  --white: #fff;
+  --light-grey: #eee;
+  --primary: #ffc900;
+  --secondary: #e27044;
+  --purple: #624580;
+  --transparent: transparent;
+  --border-radius: 32px;
+  --primary-50: #ffc90080;
+  --services-gap: 8.89vw;
+}
+
+img {
+    display: block;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%; 
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-img{
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-list li a:hover {
+  color: #ffd700; /* gold color on hover */
+}
+
+
+.header {
+    width: 100%;
+    height: 100vh; /* Adjust as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.header-container{
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    color: white;
+    padding: 0 150px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.marlow {
+    position: absolute;
+    bottom: 0; 
+    left: 85%;
+    width: 20%;
+    height: 20%;
+    object-fit: contain;
+    z-index: -1;
+}
+
+.header-text {
+    font-size: clamp(100px, 10vw, 200px);
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+
+.toptext {
+    font-size: clamp(50px, 10vw, 64px);
+    margin-bottom: 1%;
+}
+
+.bottomtext {
+    font-size: clamp(16px, 2vw, 32px);
+}
+
+
+.metrics{
+    color: #ffffff;
+    background-color: var(--secondary);
+    background-image: linear-gradient(215deg, var(--primary), var(--secondary) 50%, var(--purple));
+    text-align: center;
+    padding: 10% 5%;
+    text-align: justify;
+    font-size: 160%;
+}
+
+
+.metrics-warper {
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.ipadr {
+    font-size: clamp(64px, 5vw, 128px);
+    margin-top: 1%;
+    margin-bottom: 1%;
+    color: var(--white);
+}
+
+
+.featuredart-img {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.footer {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--purple);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 780px) {
+
+    .header-container{
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1px;
+        padding: 0 5%;
+        text-align: center;
+        color: white;
+        width: 100%;
+        box-sizing: border-box
+    }
+
+    .header-text {
+        top: auto;
+        /* font-size: 40px; */
+        font-size: clamp(32px, 10vw, 64px);
+        padding: 0 5%;
+        max-width: 90%;
+        text-align: center;
+    }
+    .bottomtext {
+        top: auto;
+        font-size: clamp(12px, 5vw, 20px);
+        padding: 0 5%;
+        max-width: 90%;
+        text-align: center;
+    }
+    .toptext {
+        top: auto;
+        font-size: clamp(12px,5vw, 20px);
+        padding: 0 0%;
+        max-width: 90%;
+        text-align: center;
+    }
+
+    .ipadr {
+        font-size: 50px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        color: var(--white);
+    }
+
+    .online-player-count {
+        top: auto;
+        font-size: clamp(12px, 5vw, 20px);
+        padding: 0 5%;
+        max-width: 90%;
+        text-align: center;
+    }
+    
+}
